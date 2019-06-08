@@ -8,7 +8,9 @@ A Wii remote and a gun style casing with trigger. Cheapest ones can be obtained 
 
 ## IR LED harness
 
-Ethernet cable split up to provide pairs as the leads for LEDs (of course any wire will do). Used some testing PCB for easier soldering. Cut up a USB cable to connect the series.
+For best results, 940nm wavelength LEDs are the most sensitive. Having a wide angle of light doesn't hurt, 45 degrees work quite well. 
+
+Ethernet cable is split up to provide pairs as the leads for LEDs (of course any wire will do). Used some testing PCB for easier soldering and cut up a USB cable to connect the series.
 
 ![Wired up](https://i.imgur.com/pdWCAM9.png)
 
